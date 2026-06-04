@@ -1,0 +1,103 @@
+model_provider = "custom"
+model = "gpt-5.5"
+model_reasoning_effort = "medium"
+disable_response_storage = true
+
+[model_providers.custom]
+name = "custom"
+wire_api = "responses"
+requires_openai_auth = true
+base_url = "https://www.allure-api.online/v1"
+
+[projects.'c:\users\30789']
+trust_level = "trusted"
+
+[projects.'d:\yolo_lstm（删：放c盘）']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-10\new-chat']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-10\new-chat-2']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-11\new-chat']
+trust_level = "trusted"
+
+[projects.'d:\documents\new project']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-15\checkpoint-3d-depth-depth-depth-checkpoint']
+trust_level = "trusted"
+
+[projects.'d:\program files\polyspace']
+trust_level = "trusted"
+
+[projects.'d:\users\30789\desktop\3d_real_car']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-18\atuodl']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-18\hello']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-18\atuodl-2']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-19\error-query-closed-before-response-received']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-19\update-todos-read-train-py-lines']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-19\new-chat']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-19\new-chat-2']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-21\new-chat']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-21\desiregs-streetgs']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-21\files-mentioned-by-the-user-fe49ba032a17724bb89dfa4ca54481be']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-22\new-chat']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-23\error-query-closed-before-response-received']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-23\sessions-history-jsonl-settings-json-settings']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-26\new-chat']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-26\new-chat-2']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-28\files-mentioned-by-the-user-fig14']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-28\files-mentioned-by-the-user-xlsx']
+trust_level = "trusted"
+
+[projects.'c:\users\30789\documents\codex\2026-05-30\files-mentioned-by-the-user-street']
+trust_level = "trusted"
+
+[projects.'d:\users\30789\desktop\论文\3dgself']
+trust_level = "trusted"
+
+[tui.model_availability_nux]
+"gpt-5.5" = 2
+
+[windows]
+sandbox = "elevated"
+
+[features]
+goals = true

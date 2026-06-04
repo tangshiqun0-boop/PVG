@@ -1,0 +1,22 @@
+# 数据集、权重、大文件
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+checkpoints/
+weights/
+logs/
+runs/
+dataset/
+data/
+__pycache__/
+*.pyc
+venv/
+.env
+*.zip
+*.tar
+CMakeFiles/
+build/
+install/
+eval_output/
+lost+found/

@@ -1,0 +1,12 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "sk-txV5gCOfvUCFDf0dHKGgbQSTP2DpZjF7VZEZTXc73HDS0tQr",
+    "ANTHROPIC_BASE_URL": "https://www.allure-api.online",
+    "ANTHROPIC_MODEL": "gpt-5.5",
+    "ANTHROPIC_REASONING_MODEL": "gpt-5.5",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-sonnet-4-6-1m",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-opus-4-6-thinking",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-4-7"
+  },
+  "includeCoAuthoredBy": false
+}
